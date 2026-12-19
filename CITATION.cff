@@ -1,0 +1,25 @@
+# Generated from https://github.com/soodoku/soodoku.github.io/blob/main/research/catalog.json
+# Edit the catalog, not this file.
+cff-version: 1.2.0
+message: If you use these materials, please cite the paper.
+title: "Replication materials for: By the Numbers: Toward More Precise Numerical Summaries of Results"
+authors:
+  - given-names: "Gaurav"
+    family-names: "Sood"
+  - given-names: "Andrew"
+    family-names: "Guess"
+repository-code: "https://github.com/recite/quant-discipline"
+url: "https://gsood.com/research/by-the-numbers-toward-more-precise-numerical-summaries-of-results/"
+preferred-citation:
+  type: article
+  title: "By the Numbers: Toward More Precise Numerical Summaries of Results"
+  authors:
+    - given-names: "Gaurav"
+      family-names: "Sood"
+    - given-names: "Andrew"
+      family-names: "Guess"
+  journal: "The Political Methodologist"
+  volume: "24"
+  issue: "1"
+  year: 2016
+  url: "https://polmeth.org/blog/numbers-toward-more-precise-numerical-summaries"
